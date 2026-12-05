@@ -12,15 +12,17 @@ I use Windows shortcuts to bring these details together. Instead of opening an I
 
 ## Example: Cursor with WSL
 
-Search for `demo-frontend` and select `demo-frontend.Nuxt`.
+First, create and configure a profile named `Nuxt` in Cursor, with the extensions and settings you want to reuse.
 
-The shortcut points to `Cursor.exe` with these arguments:
+Create a Windows desktop shortcut named `demo-frontend.Nuxt`. In the shortcut properties, set **Target** to the IDE executable followed by its launch arguments:
 
 ```text
---profile "Nuxt" --remote wsl+Ubuntu /home/dev/workspace/demo-frontend
+"C:\path\to\Cursor.exe" --profile "Nuxt" --remote wsl+Ubuntu /home/dev/workspace/demo-frontend
 ```
 
-This opens the project in WSL Ubuntu using the Nuxt profile. The path, distribution name, and profile are examples; adjust them for your own environment.
+Replace `C:\path\to\Cursor.exe` with the actual path to your IDE. Adjust the profile name, WSL distribution, and project path for your environment.
+
+Now search for `demo-frontend` in Windows Search or PowerToys Command Palette and select `demo-frontend.Nuxt`. This opens the project in WSL Ubuntu using the Nuxt profile.
 
 The same approach works for local Windows projects and SSH projects, using the appropriate IDE launch arguments. The idea is not specific to Cursor or WSL.
 
