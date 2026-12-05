@@ -26,6 +26,8 @@ I use the same general approach for SSH projects, with the appropriate remote co
 
 ## Why I keep doing this
 
+This approach relies mostly on built-in Windows features and existing IDE capabilities. No custom launcher or additional project management tool is needed.
+
 There is some initial setup, and each new project needs a shortcut. But the more projects I manage and the more often I switch between them, the more useful this becomes.
 
 The idea is simple: deal with the complexity during setup, so that starting work becomes a matter of searching for a project name.
