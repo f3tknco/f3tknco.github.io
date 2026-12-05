@@ -1,16 +1,16 @@
-# Open WSL and SSH Projects from Windows Search
+# Project Shortcuts: From Search to Workspace
 
-I work with multiple development and operations projects. Some are in WSL, others are on remote machines accessed via SSH. Different types of projects also use different IDE profiles.
+I work with multiple development and operations projects. They use different IDE profiles and may live on Windows, in WSL, or on remote machines accessed via SSH.
 
-I use Windows desktop shortcuts to make project switching simpler. Instead of opening an IDE first and then selecting a profile and a remote workspace, I search for the project name and open it directly.
+I use Windows shortcuts to bring these details together. Instead of opening an IDE first and then selecting a profile and a workspace, I search for the project name and open it directly with the right setup.
 
 ## How I organize it
 
+- **One shortcut per project.** Each shortcut points to the IDE and specifies the named profile, project path, and remote environment (if needed).
 - **Name shortcuts after projects.** I use `<project-name>.<profile>.lnk` and keep the shortcuts on my desktop. I find them through Windows Search or PowerToys Command Palette.
-- **Put the launch arguments in the shortcut.** Each shortcut specifies the IDE profile, remote environment, and project path.
 - **Reuse profiles across similar projects.** For example, Nuxt and Spring Boot have their own profiles, with suitable extensions and settings. Project-specific AI agent rules stay in the repository.
 
-## Example
+## Example: Cursor with WSL
 
 Search for `demo-frontend` and select `demo-frontend.Nuxt`.
 
@@ -22,7 +22,7 @@ The shortcut points to `Cursor.exe` with these arguments:
 
 This opens the project in WSL Ubuntu using the Nuxt profile. The path, distribution name, and profile are examples; adjust them for your own environment.
 
-I use the same general approach for SSH projects, with the appropriate remote connection and project path.
+The same approach works for local Windows projects and SSH projects, using the appropriate IDE launch arguments. The idea is not specific to Cursor or WSL.
 
 ## Why I keep doing this
 
